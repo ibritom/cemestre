@@ -8,7 +8,7 @@ import cemestre.modelo.Combinacion;
 public class MasCreditosCriterio implements Ordenamiento {
     @Override
     public String getNombre() {
-        return "Más creditos";
+        return "Más créditos";
     }
 
     @Override

@@ -9,7 +9,7 @@ import java.util.ArrayList;
 public class HoraPromedioInicioCriterio implements Ordenamiento {
     @Override
     public String getNombre() {
-        return "Hora promedio de incio";
+        return "Hora promedio de inicio";
     }
 
     @Override
