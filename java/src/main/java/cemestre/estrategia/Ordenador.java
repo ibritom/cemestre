@@ -1,27 +1,20 @@
 package cemestre.estrategia;
 
 import cemestre.modelo.Combinacion;
-
 import java.util.List;
 
-/** Contexto del Strategy: usa el criterio activo y permite cambiarlo mientras el programa corre. */
 public class Ordenador {
-    private CriterioOrden criterio;
+    private Ordenamiento criterio;
 
-    public Ordenador(CriterioOrden criterioInicial) {
-        setCriterio(criterioInicial);
+    public Ordenador(Ordenamiento criterioInicial) {
+        this.criterio = criterioInicial;
     }
 
-    public CriterioOrden getCriterio() { return criterio; }
-
-    public void setCriterio(CriterioOrden criterio) {
-        if (criterio == null) {
-            throw new IllegalArgumentException("El criterio no puede ser nulo");
-        }
-        this.criterio = criterio;
+    public void setCriterio(Ordenamiento nuevo) {
+        this.criterio = nuevo;
     }
 
-    public List<Combinacion> ordenar(List<Combinacion> combinaciones) {
-        return criterio.ordenar(combinaciones);
+    public List<Combinacion> ordenar(List<Combinacion> lista) {
+        return criterio.ordenar(lista);
     }
 }
