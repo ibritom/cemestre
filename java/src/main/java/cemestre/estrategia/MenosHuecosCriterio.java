@@ -4,6 +4,7 @@ import java.util.List;
 
 import cemestre.modelo.BloqueHorario;
 import cemestre.modelo.Combinacion;
+import cemestre.modelo.DiaSemana;
 import java.util.ArrayList;
 
 public class MenosHuecosCriterio implements Ordenamiento {
@@ -20,14 +21,19 @@ public class MenosHuecosCriterio implements Ordenamiento {
     }
 
     private static int minutosDeHuecos(Combinacion c) {
-        List<BloqueHorario> bloques = c.getBloques();
         int total = 0;
-        for (int i = 1; i < bloques.size(); i++) {
-            BloqueHorario anterior = bloques.get(i - 1);
-            BloqueHorario actual = bloques.get(i);
-            if (anterior.getDia() == actual.getDia()) {
-                total += Math.max(0, actual.getInicioMinutos() - anterior.getFinMinutos());
+        DiaSemana diaActual = null;
+        int finMaximo = 0;
+        for (BloqueHorario b : c.getBloques()) {
+            if (b.getDia() != diaActual) {
+                diaActual = b.getDia();
+                finMaximo = b.getFinMinutos();
+                continue;
             }
+            if (b.getInicioMinutos() > finMaximo) {
+                total += b.getInicioMinutos() - finMaximo;
+            }
+            finMaximo = Math.max(finMaximo, b.getFinMinutos());
         }
         return total;
     }
