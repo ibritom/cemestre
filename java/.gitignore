@@ -1,0 +1,15 @@
+
+# Resultados generados de Java
+
+/out/
+/target/
+*.class
+/cemestre.jar
+
+# Archivos locales de IDE y sistema
+
+/.idea/
+/.vscode/
+*.iml
+.DS_Store
+Thumbs.db
