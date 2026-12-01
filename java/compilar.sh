@@ -30,7 +30,7 @@ mkdir -p "$build/clases"
 # Obtener todos los archivos fuente.
 
 mapfile -d '' -t fuentes < <(
-    find src -name '*.java' -print0
+    find src/main/java src/test/java -name '*.java' -print0
 )
 
 # Compilar el proyecto.
