@@ -1,9 +1,9 @@
 package cemestre.estrategia;
 
-import java.util.List;
-import cemestre.modelo.Combinacion;
+/**
+ * Interfaz de compatibilidad para las implementaciones
+ * originales del patron Strategy.
+ */
+public interface Ordenamiento extends CriterioOrden {
 
-public interface Ordenamiento {
-    String getNombre();
-    List<Combinacion> ordenar(List<Combinacion> lista);
 }
