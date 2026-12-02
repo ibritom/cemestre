@@ -121,12 +121,12 @@
     {
       "codigo": "FI1102",
       "area": "ciencias-naturales",
-      "aprobado": false
+      "aprobado": true
     },
     {
       "codigo": "FI1202",
       "area": "ciencias-naturales",
-      "aprobado": false
+      "aprobado": true
     },
     {
       "codigo": "MA2104",
@@ -138,7 +138,7 @@
     {
       "codigo": "CE1106",
       "area": "carrera",
-      "aprobado": false
+      "aprobado": true
     },
     {
       "codigo": "CE2201",
@@ -153,12 +153,12 @@
     {
       "codigo": "EL2207",
       "area": "electronica",
-      "aprobado": false
+      "aprobado": true
     },
     {
       "codigo": "PI2609",
       "area": "matematica",
-      "aprobado": false
+      "aprobado": true
     },
     {
       "codigo": "SO4604",
@@ -185,7 +185,7 @@
     {
       "codigo": "MA2105",
       "area": "matematica",
-      "aprobado": false
+      "aprobado": true
     },
     {
       "codigo": "PI5516",
@@ -270,7 +270,7 @@
     },
     {
       "codigo": "CS3404",
-      "area": "carrera",
+      "area": "general",
       "aprobado": false
     }
   ],
@@ -302,7 +302,7 @@
     },
     {
       "codigo": "CS4402",
-      "area": "carrera",
+      "area": "general",
       "aprobado": false
     }
   ],

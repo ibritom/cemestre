@@ -4,302 +4,372 @@
   "Bloque 0": [
     {
       "codigo": "CI0200",
+      "area": "general",
       "aprobado": false
     },
     {
       "codigo": "CI0202",
+      "area": "ingles",
       "aprobado": true
     }
   ],
   "Bloque 1": [
     {
       "codigo": "CI1106",
+      "area": "general",
       "aprobado": true
     },
     {
       "codigo": "CI1230",
+      "area": "ingles",
       "aprobado": true
     },
     {
       "codigo": "CS1502",
+      "area": "general",
       "aprobado": true
     },
     {
       "codigo": "MA0101",
+      "area": "matematica",
       "aprobado": true
     },
     {
       "codigo": "QU1102",
+      "area": "ciencias-naturales",
       "aprobado": true
     },
     {
       "codigo": "QU1106",
+      "area": "ciencias-naturales",
       "aprobado": true
     },
     {
       "codigo": "SE1100",
+      "area": "cultural-deportiva",
       "aprobado": false
     },
     {
       "codigo": "SE1200",
+      "area": "cultural-deportiva",
       "aprobado": false
     }
   ],
   "Bloque 2": [
     {
       "codigo": "CI1107",
+      "area": "general",
       "aprobado": true
     },
     {
       "codigo": "CI1231",
+      "area": "ingles",
       "aprobado": true
     },
     {
       "codigo": "FH1000",
+      "area": "humanidades",
       "aprobado": false
     },
     {
       "codigo": "QU1104",
+      "area": "ciencias-naturales",
       "aprobado": true
     },
     {
       "codigo": "QU1107",
+      "area": "ciencias-naturales",
       "aprobado": true
     },
     {
       "codigo": "FI1101",
+      "area": "ciencias-naturales",
       "aprobado": true
     },
     {
       "codigo": "FI1201",
+      "area": "ciencias-naturales",
       "aprobado": true
     },
     {
       "codigo": "MA1102",
+      "area": "matematica",
       "aprobado": true
     },
     {
       "codigo": "SE1400",
+      "area": "cultural-deportiva",
       "aprobado": false
     }
   ],
   "Bloque 3": [
     {
       "codigo": "CO2201",
+      "area": "carrera",
       "aprobado": true
     },
     {
       "codigo": "CS2101",
+      "area": "general",
       "aprobado": true
     },
     {
       "codigo": "CO2205",
+      "area": "carrera",
       "aprobado": true
     },
     {
       "codigo": "CO4108",
+      "area": "carrera",
       "aprobado": true
     },
     {
       "codigo": "FI1102",
+      "area": "ciencias-naturales",
       "aprobado": false
     },
     {
       "codigo": "FI1202",
+      "area": "ciencias-naturales",
       "aprobado": false
     },
     {
       "codigo": "MA1103",
+      "area": "matematica",
       "aprobado": true
     }
   ],
   "Bloque 4": [
     {
       "codigo": "CO2202",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO2203",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO3401",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "FI2103",
+      "area": "ciencias-naturales",
       "aprobado": false
     },
     {
       "codigo": "PI2609",
+      "area": "matematica",
       "aprobado": false
     },
     {
       "codigo": "MA2104",
+      "area": "matematica",
       "aprobado": true
     }
   ],
   "Bloque 5": [
     {
       "codigo": "CO3301",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "C03305",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO3403",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "MA2105",
+      "area": "matematica",
       "aprobado": false
     },
     {
       "codigo": "CO3404",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO3405",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "ME2208",
+      "area": "materiales",
       "aprobado": false
     }
   ],
   "Bloque 6": [
     {
       "codigo": "AE5111",
+      "area": "general",
       "aprobado": false
     },
     {
       "codigo": "CM3207",
+      "area": "matematica",
       "aprobado": false
     },
     {
       "codigo": "CO3304",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO3501",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO4308",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO5013",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CS2303",
-      "aprobado": false 
+      "area": "general",
+      "aprobado": false
     }
   ],
   "Bloque 7": [
     {
       "codigo": "CO3103",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO3302",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO3407",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO3503",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO4307",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO4409",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO4505",
+      "area": "carrera",
       "aprobado": false
     }
   ],
   "Bloque 8": [
     {
       "codigo": "CO4106",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO4107",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO4309",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO4405",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO4406",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CS3404",
+      "area": "general",
       "aprobado": false
     }
   ],
   "Bloque 9": [
     {
       "codigo": "AE5121",
+      "area": "general",
       "aprobado": false
     },
     {
       "codigo": "CO5012",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO5023",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO5032",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO5051",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO5056",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CS4402",
+      "area": "general",
       "aprobado": false
     }
   ],
   "Bloque 10": [
     {
       "codigo": "CO5022",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO5024",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO5031",
+      "area": "carrera",
       "aprobado": false
     },
     {
       "codigo": "CO5057",
+      "area": "carrera",
       "aprobado": false
     }
   ]
